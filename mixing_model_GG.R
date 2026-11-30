@@ -91,17 +91,17 @@ for(i in 1:nrow(lake)) {
     Depth = lake$Depth[i],
     AD = lake$AD[i],
     
-    guano_lo  = quantile(best[, "guano"], 0.025),
+    guano_lo  = quantile(best[, "guano"], 0.25),
     guano_med = median(best[, "guano"]),
-    guano_hi  = quantile(best[, "guano"], 0.975),
+    guano_hi  = quantile(best[, "guano"], 0.75),
     
-    Hg2_lo  = quantile(best[, "Hg2"], 0.025),
+    Hg2_lo  = quantile(best[, "Hg2"], 0.25),
     Hg2_med = median(best[, "Hg2"]),
-    Hg2_hi  = quantile(best[, "Hg2"], 0.975),
+    Hg2_hi  = quantile(best[, "Hg2"], 0.75),
     
-    soil_lo  = quantile(best[, "soil_moss"], 0.025),
+    soil_lo  = quantile(best[, "soil_moss"], 0.25),
     soil_med = median(best[, "soil_moss"]),
-    soil_hi  = quantile(best[, "soil_moss"], 0.975)
+    soil_hi  = quantile(best[, "soil_moss"], 0.75)
   )
   
   results <- bind_rows(results, out)
